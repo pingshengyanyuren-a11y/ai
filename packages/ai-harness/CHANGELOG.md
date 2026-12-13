@@ -1,5 +1,20 @@
 # @tanstack/ai-harness
 
+## 0.9.0
+
+### Minor Changes
+
+- [#2386](https://github.com/TanStack/ai/pull/2386) [`f7425e1`](https://github.com/TanStack/ai/commit/f7425e102fed5d2e96ffc57ac9a85fcddb206f42) - `WorkspaceHooks` has an `afterRemove` hook. It runs after `patch` deletes a file, and for the old path of a file that `patch` moves, so a plugin that tracks files (an index, a cache, a watcher) can drop the path. The text that the hook returns is added to the result of `patch`, and a hook that throws fails the call.
+
+### Patch Changes
+
+- [#2428](https://github.com/TanStack/ai/pull/2428) [`00b992c`](https://github.com/TanStack/ai/commit/00b992ccbe838b7cad779eca4a7a7a5c1f39eb3f) - Preserve the stopped turn's JSON overrides (`model`, `modelOptions`, `reasoning`, `promptCache`, `systemPreamble`, `ephemeral`) on `InterruptedTurnRecord` so `session.resolve()` continues the turn on the same model and options.
+
+- Updated dependencies [[`f27a6aa`](https://github.com/TanStack/ai/commit/f27a6aa1c61ded102549fc0544aa7871ec62dc53), [`19912ac`](https://github.com/TanStack/ai/commit/19912aca1df5006c0c12afcd2d32fb3af9ff3502), [`d808481`](https://github.com/TanStack/ai/commit/d808481896f7fc5e5dfc2bceaaf26328bfe9292e), [`a555ae8`](https://github.com/TanStack/ai/commit/a555ae87c5b9aa80bee92520f7f452a4da0b9bee), [`60440e0`](https://github.com/TanStack/ai/commit/60440e01eaf52ad00d01cd7af8b7411bb05c3f31)]:
+  - @tanstack/ai@1.15.0
+  - @tanstack/ai-utils@1.2.0
+  - @tanstack/ai-persistence@1.2.0
+
 ## 0.8.1
 
 ### Patch Changes

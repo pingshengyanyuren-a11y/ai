@@ -1,5 +1,16 @@
 # @tanstack/ai-lovable
 
+## 1.2.1
+
+### Patch Changes
+
+- [#2384](https://github.com/TanStack/ai/pull/2384) [`60440e0`](https://github.com/TanStack/ai/commit/60440e01eaf52ad00d01cd7af8b7411bb05c3f31) - The OpenAI, Groq, and Lovable transcription adapters now name an audio `Blob` or data URL after its media type, such as `audio.webm` for `audio/webm;codecs=opus` or `audio.m4a` for `audio/x-m4a`. Before, a Blob was always sent as `audio.mp3`, and a data URL took the raw subtype. A type with no known extension keeps the old name. `@tanstack/ai-utils` exports the `audioExtension` helper they share.
+
+- Updated dependencies [[`f27a6aa`](https://github.com/TanStack/ai/commit/f27a6aa1c61ded102549fc0544aa7871ec62dc53), [`19912ac`](https://github.com/TanStack/ai/commit/19912aca1df5006c0c12afcd2d32fb3af9ff3502), [`d808481`](https://github.com/TanStack/ai/commit/d808481896f7fc5e5dfc2bceaaf26328bfe9292e), [`a555ae8`](https://github.com/TanStack/ai/commit/a555ae87c5b9aa80bee92520f7f452a4da0b9bee), [`60440e0`](https://github.com/TanStack/ai/commit/60440e01eaf52ad00d01cd7af8b7411bb05c3f31)]:
+  - @tanstack/ai@1.15.0
+  - @tanstack/ai-utils@1.2.0
+  - @tanstack/openai-base@1.3.0
+
 ## 1.2.0
 
 ### Minor Changes
